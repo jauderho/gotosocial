@@ -24,7 +24,7 @@
     "modern-normalize": "^1.1.0",
     "nanoid": "^5.0.9",
     "object-to-formdata": "^4.4.2",
-    "papaparse": "^5.3.2",
+    "papaparse": "^5.7.1",
     "parse-link-header": "^2.0.0",
     "photoswipe": "^5.4.4",
     "photoswipe-dynamic-caption-plugin": "^1.2.7",
